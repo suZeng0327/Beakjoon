@@ -21,14 +21,16 @@ int main()
         {
             for (int j = 0; j < k; j++)
             {
-                board[i][j] = ps[idx++];
+                board[i][j] = ps[idx];
+                idx++;
             }
         }
         else
         {
             for (int j = k - 1; j >= 0; j--)
             {
-                board[i][j] = ps[idx++];
+                board[i][j] = ps[idx];
+                idx++;
             }
         }
     }
